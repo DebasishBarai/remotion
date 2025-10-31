@@ -1,4 +1,4 @@
-import { VideoInputProps } from "@/remootion/root";
+import { VideoInputProps } from "@/remotion/root";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 
 export const RemotionVideo: React.FC<VideoInputProps> = ({ name }) => {
